@@ -1,0 +1,874 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+font-family: "Times New Roman", Georgia, serif;
+background-color: #f8fafc;
+color: #0f172a;
+line-height: 1.55;
+}
+/* Header: паҳнои пурраи экран, соя танҳо дар поён */
+header {
+position: sticky;
+top: 0;
+z-index: 100;
+width: 100%;
+background-color: #ffffff;
+border-bottom: 1px solid #cbd5e1;
+box-shadow: 0 4px 14px -2px rgba(15, 23, 42, 0.14);
+}
+.header-inner {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: nowrap;
+gap: 16px;
+width: 100%;
+max-width: 1280px;
+margin: 0 auto;
+padding: 14px 32px;
+}
+/* Логотип: INSOF ва CLINIC дар як хат, СТОМАТОЛОГИЯ дар поён */
+.logo {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+text-decoration: none;
+white-space: nowrap;
+flex-shrink: 0;
+}
+.logo-icon {
+width: 34px;
+height: 34px;
+color: #0f766e;
+background: none;
+border: none;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+flex-shrink: 0;
+}
+.logo-icon svg {
+width: 30px;
+height: 30px;
+display: block;
+stroke: currentColor;
+fill: none;
+stroke-width: 1.9;
+stroke-linecap: round;
+stroke-linejoin: round;
+}
+.logo-text {
+display: inline-flex;
+flex-direction: column;
+line-height: 1.1;
+}
+.logo-main {
+display: inline-flex;
+align-items: baseline;
+gap: 5px;
+font-size: 20px;
+font-weight: bold;
+color: #0f172a;
+white-space: nowrap;
+}
+.logo-accent {
+display: inline;
+color: #0284c7;
+}
+.logo-sub {
+display: block;
+font-size: 10px;
+font-weight: normal;
+color: #64748b;
+letter-spacing: 1.4px;
+margin-top: 3px;
+white-space: nowrap;
+}
+/* Навигация */
+nav {
+display: flex;
+align-items: center;
+flex-wrap: nowrap;
+gap: 12px;
+}
+nav a {
+text-decoration: none;
+color: #334155;
+font-size: 13px;
+white-space: nowrap;
+padding: 6px 4px;
+border-bottom: 2px solid transparent;
+}
+nav a:hover,
+nav a.active {
+color: #0f766e;
+border-bottom-color: #0f766e;
+}
+/* Қисми рости шапка */
+.header-right {
+display: flex;
+align-items: center;
+gap: 14px;
+flex-shrink: 0;
+white-space: nowrap;
+}
+.phone {
+text-align: right;
+font-size: 12px;
+color: #475569;
+line-height: 1.25;
+}
+.phone strong {
+color: #0f172a;
+font-size: 13px;
+}
+/* Тугмаҳо */
+.btn {
+display: inline-block;
+text-decoration: none;
+background-color: #0f766e;
+color: #ffffff;
+padding: 9px 16px;
+border-radius: 6px;
+font-size: 13px;
+white-space: nowrap;
+}
+.btn:hover {
+background-color: #115e59;
+}
+.btn-outline {
+background-color: #ffffff;
+color: #0f172a;
+border: 1px solid #cbd5e1;
+}
+.btn-outline:hover {
+background-color: #f1f5f9;
+}
+/* Бахшҳои асосӣ */
+.section {
+max-width: 1280px;
+margin: 0 auto;
+padding: 48px 32px;
+}
+.section-title {
+text-align: center;
+margin-bottom: 32px;
+}
+.section-title h2 {
+font-size: 28px;
+color: #0f172a;
+margin-bottom: 8px;
+}
+.section-title p {
+color: #475569;
+font-size: 15px;
+}
+/* Hero дар index.html */
+.hero {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 44px 32px 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+  gap: 32px;
+  align-items: center;
+}
+.hero > * {
+  min-width: 0;
+}
+.hero-text {
+  max-width: 540px;
+}
+
+.badge {
+display: inline-block;
+background-color: #f0fdfa;
+color: #0f766e;
+border: 1px solid #99f6e4;
+padding: 5px 12px;
+border-radius: 999px;
+font-size: 11px;
+letter-spacing: 0.6px;
+margin-bottom: 14px;
+}
+.hero h1 {
+  font-size: 38px;
+  line-height: 1.16;
+  color: #0f172a;
+  margin-bottom: 14px;
+}
+.hero p {
+color: #475569;
+font-size: 16px;
+margin-bottom: 20px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.hero-meta {
+font-size: 13px;
+color: #64748b;
+}
+/* Hero мисли намуна: таносуби баробар ва расм бе буридани логотип */
+.hero {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 32px 28px;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.hero > * {
+  min-width: 0;
+}
+
+.hero-media {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: 78% center;
+  display: block;
+}
+
+/* 4 корти поён: иконка дар болои сарлавҳа, нарх ва тугма дар як хат */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.card-footer .price {
+  margin-bottom: 0;
+}
+.card {
+background-color: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 12px;
+padding: 22px;
+display: flex;
+flex-direction: column;
+}
+.card-icon {
+width: 48px;
+height: 48px;
+border-radius: 12px;
+background-color: #f0fdfa;
+border: 1px solid #99f6e4;
+color: #0f766e;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-bottom: 14px;
+flex-shrink: 0;
+}
+.card-icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.card h3 {
+font-size: 18px;
+margin-bottom: 8px;
+color: #0f172a;
+}
+.card p {
+font-size: 14px;
+color: #475569;
+margin-bottom: 14px;
+flex-grow: 1;
+}
+.price {
+font-weight: bold;
+color: #0f766e;
+margin-bottom: 14px;
+font-size: 15px;
+}
+/* Саҳифаи about.html */
+.about-top {
+display: grid;
+grid-template-columns: 1.2fr 0.8fr;
+gap: 32px;
+align-items: center;
+margin-bottom: 48px;
+}
+.about-text p {
+color: #334155;
+margin-bottom: 14px;
+}
+.stat-boxes {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 14px;
+margin-top: 20px;
+}
+.stat-box {
+background-color: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 10px;
+padding: 16px;
+}
+.stat-box strong {
+display: block;
+font-size: 22px;
+color: #0f766e;
+}
+.stat-box span {
+font-size: 13px;
+color: #475569;
+}
+.about-media img {
+width: 100%;
+height: 320px;
+object-fit: cover;
+border-radius: 12px;
+border: 1px solid #e2e8f0;
+display: block;
+}
+.leaders-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+}
+.leader-card {
+background-color: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 12px;
+overflow: hidden;
+}
+.leader-card img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+display: block;
+}
+.leader-card > div {
+padding: 18px;
+}
+.role-badge {
+display: inline-block;
+font-size: 12px;
+color: #0f766e;
+background-color: #f0fdfa;
+border: 1px solid #99f6e4;
+padding: 2px 10px;
+border-radius: 999px;
+margin: 6px 0 10px;
+}
+/* Footer */
+footer {
+margin-top: 48px;
+padding: 24px 32px;
+text-align: center;
+background-color: #ffffff;
+border-top: 1px solid #cbd5e1;
+color: #475569;
+font-size: 14px;
+}
+.stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #e6f7f5; /* ранги пушти сатр — баландтар/равшантар */
+  color: #0f766e;
+  border: 1px solid #99f6e4;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #0f766e;
+  background-color: #f0fdfa;
+  border: 1px solid #99f6e4;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.ig-link:hover {
+  background-color: #ccfbf1;
+  color: #115e59;
+}
+
+.ig-link svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Мутобиқшавӣ */
+@media (max-width: 1024px) {
+.header-inner {
+flex-wrap: wrap;
+padding: 12px 20px;
+}
+nav {
+flex-wrap: wrap;
+order: 3;
+width: 100%;
+justify-content: center;
+}
+.hero,
+.about-top {
+grid-template-columns: 1fr;
+}
+.cards {
+grid-template-columns: repeat(2, 1fr);
+}
+.leaders-grid {
+grid-template-columns: 1fr;
+}
+}
+@media (max-width: 600px) {
+.cards,
+.stat-boxes {
+grid-template-columns: 1fr;
+}
+.hero h1 {
+font-size: 30px;
+}
+}
+
+
+
+
+
+/* Саҳифаи Дар бораи мо */
+.about-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 32px 48px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+.breadcrumb a {
+  color: #0f766e;
+  text-decoration: none;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.about-heading h1 {
+  font-size: 34px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.about-heading p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.about-story-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 38px;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.about-story-text h2 {
+  font-size: 26px;
+  color: #0f172a;
+  margin: 10px 0 12px;
+}
+
+.about-story-text p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.about-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.metric-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.metric-item strong {
+  display: block;
+  font-size: 20px;
+  color: #0f766e;
+}
+
+.metric-item span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.about-story-photo {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.about-story-photo img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.leaders-section h2 {
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.leaders-sub {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.leaders-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.leader-box {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.leader-avatar {
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+}
+
+.leader-info h3 {
+  font-size: 15px;
+  color: #0f172a;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.leader-role {
+  display: inline-block;
+  font-size: 11px;
+  color: #0f766e;
+  background: #e6f7f5;
+  border: 1px solid #99f6e4;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.leader-info p {
+  font-size: 12.5px;
+  color: #475569;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.leader-links {
+  display: flex;
+  gap: 10px;
+}
+
+.leader-links a {
+  color: #64748b;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.leader-links a:hover {
+  color: #0f766e;
+}
+
+.leader-links svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 1024px) {
+  .about-story-grid,
+  .leaders-row {
+    grid-template-columns: 1fr;
+  }
+
+  .about-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+
+/* Хизматҳо (services.html) */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card .price {
+  margin-top: auto;
+  font-weight: bold;
+  color: #0f766e;
+  font-size: 15px;
+}
+
+@media (max-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Духтурон (doctors.html) */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.doctor-card {
+  display: flex;
+  gap: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+  align-items: flex-start;
+}
+
+.doctor-photo {
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid #cbd5e1;
+}
+
+.doctor-body h3 {
+  font-size: 18px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.doctor-body p {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.55;
+  margin: 8px 0 14px;
+}
+
+@media (max-width: 1024px) {
+  .doctors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-card {
+    flex-direction: column;
+  }
+
+  .doctor-photo {
+    width: 100%;
+    height: 220px;
+  }
+}
+header {
+  border-bottom: 2px solid #cbd5e1 !important;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16) !important;
+}
+/* ===== Услуби тиллоии Insof Dental Clinic ===== */
+:root {
+  --gold: #b8860b;
+  --gold-light: #d4af37;
+  --gold-soft: #fdf8eb;
+  --gold-border: #e6d5a3;
+  --dark: #1e1b18;
+  --muted: #5c5449;
+  --bg-warm: #faf8f5;
+}
+
+body {
+  background-color: var(--bg-warm) !important;
+  color: var(--dark) !important;
+}
+
+/* Header бо хати тиллоии зери он */
+header {
+  background: #ffffff !important;
+  border-bottom: 2px solid var(--gold-border) !important;
+  box-shadow: 0 4px 16px rgba(30, 27, 24, 0.08) !important;
+}
+
+/* Логотип */
+.logo-accent {
+  color: var(--gold) !important;
+}
+
+.logo-icon svg {
+  fill: var(--gold) !important;
+}
+
+/* Менюи фаъол */
+nav a:hover,
+nav a.active {
+  color: var(--gold) !important;
+  border-bottom-color: var(--gold) !important;
+}
+
+/* Тугмаҳо (Сабт шудан ва ғ.) */
+.btn {
+  background: linear-gradient(135deg, #c59b27, #9e730d) !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(184, 134, 11, 0.25) !important;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #d4af37, #b8860b) !important;
+}
+
+/* Беҷҳо, нақшҳо ва иконкаҳо */
+.badge,
+.leader-role {
+  background: var(--gold-soft) !important;
+  color: #8c6408 !important;
+  border: 1px solid var(--gold-border) !important;
+}
+
+.card-icon svg,
+.leader-links a svg {
+  stroke: var(--gold) !important;
+  color: var(--gold) !important;
+}
+
+/* Нархҳо ва рақамҳои муҳим */
+.card .price,
+.metric-item strong {
+  color: var(--gold) !important;
+}
+
+/* Кортҳо */
+.card,
+.doctor-card,
+.leader-box,
+.about-story-card {
+  background: #ffffff !important;
+  border-color: var(--gold-border) !important;
+}
+
+/* Footer */
+.site-footer {
+  background: #1e1b18 !important;
+  color: #e5dfd3 !important;
+  border-top: 2px solid var(--gold) !important;
+}
+
+.site-footer a,
+.ig-link {
+  color: var(--gold-light) !important;
+}
+.logo-icon svg {
+  fill: #ffffff !important;
+  stroke: var(--gold) !important;
+  stroke-width: 1.8px;
+}
